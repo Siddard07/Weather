@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="weather.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Animated background layers -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <span class="nav-icon">⛅</span>
+                <h1>Weather Forecast</h1>
+            </div>
+            <div class="nav-time" id="navTime"></div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Search: input + button side by side -->
+        <div class="container">
+            <i class="fa-solid fa-location-dot search-pin"></i>
+            <input type="text" placeholder="Search city..." id="city">
+            <button id="button">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search</span>
+            </button>
+        </div>
+
+        <!-- City label above cards -->
+        <div class="city-header">
+            <h2 id="cityname">London</h2>
+            <span class="city-dot">·</span>
+            <span class="city-date" id="cityDate"></span>
+        </div>
+        <div class="container1">
+            <div class="temperature">
+                <div class="card-label">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    Temperature
+                </div>
+                <img id="weather_img" alt="weather icon">
+                <p id="temp" class="temp-display">--</p>
+                <span class="temp-unit">°C</span>
+                <p class="condition-label"></p>
+            </div>
+            <div class="wind">
+                <div class="card-label">
+                    <i class="fa-solid fa-wind"></i>
+                    Wind
+                </div>
+                <div class="wind-circle">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+                <p id="speed" class="stat-value">--</p>
+                <span class="stat-unit">km/h</span>
+                <p class="direction"></p>
+            </div>
+            <div class="humidity">
+                <div class="card-label">
+                    <i class="fa-solid fa-droplet"></i>
+                    Humidity
+                </div>
+                <div class="drop-icon">💧</div>
+                <h1 id="humid" class="stat-value">--%</h1>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+<script src="weather.js"></script>
+</html>
